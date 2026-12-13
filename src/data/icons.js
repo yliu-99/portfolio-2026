@@ -34,6 +34,7 @@ export {
   faInstagram, // HamburgerMenu — Instagram
   faYoutube, // Footer, HamburgerMenu — YouTube
   faGithub, // Footer, HamburgerMenu — GitHub
+  faBehance, // UnderConstruction — See My Projects button
 } from "@fortawesome/free-brands-svg-icons";
 
 // ── Tool Icons (Iconify) ──────────────────────────────────────────────────

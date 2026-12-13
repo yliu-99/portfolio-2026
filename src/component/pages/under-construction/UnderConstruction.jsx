@@ -1,17 +1,17 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
   faEnvelope,
-  faLinkedin, faInstagram, faYoutube, faGithub,
+  faLinkedin, faYoutube, faGithub, faBehance,
 } from '../../../data/icons';
 import SEO from '../../SEO/SEO';
 import './UnderConstruction.scss';
 
 const EMAIL = 'yuhancreates@gmail.com';
+const BEHANCE_URL = 'https://www.behance.net/yuhanliu44';
 
 const LINKS = [
   { icon: faEnvelope,  href: `mailto:${EMAIL}`,                                  label: 'Email'     },
   { icon: faLinkedin,  href: 'https://www.linkedin.com/in/yuhan-liu-1a571524b/', label: 'LinkedIn'  },
-  { icon: faInstagram, href: 'https://instagram.com/_yuhan.liu_',                label: 'Instagram' },
   { icon: faYoutube,   href: 'https://www.youtube.com/@Yuhan_Liu',               label: 'YouTube'   },
   { icon: faGithub,    href: 'https://github.com/yliu-99',                        label: 'GitHub'    },
 ];
@@ -33,6 +33,16 @@ function UnderConstruction() {
         <p className="uc-message font-body">
           The site's getting a rebuild. In the meantime, here's where to find me.
         </p>
+
+        <a
+          className="btn uc-projects-btn"
+          href={BEHANCE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <FontAwesomeIcon icon={faBehance} />
+          See My Projects
+        </a>
 
         <div className="uc-link-row">
           {LINKS.map(({ icon, href, label }) => (
